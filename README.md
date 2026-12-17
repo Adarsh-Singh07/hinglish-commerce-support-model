@@ -26,3 +26,8 @@ Small model; must not be used to promise refund dates, delivery guarantees or co
 ## Published links
 - Hugging Face: https://huggingface.co/Adarsh2049/hinglish-commerce-support-model
 - LinkedIn: https://www.linkedin.com/feed/update/urn:li:share:7539365384974639104/
+
+## Final results
+- AutoScientist training succeeded on Qwen/Qwen3.5-2B; Adaption reported 70.9% gain, 71% adapted win rate vs 29% base.
+- Baseline Qwen/Qwen2.5-0.5B-Instruct: 152/200. Fine-tuned model: 176/200 on the 50 held-out questions (automated rubric, Kaggle notebook).
+- Adapter weights: https://huggingface.co/Adarsh2049/adaption_train_csv
