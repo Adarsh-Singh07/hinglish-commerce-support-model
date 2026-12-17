@@ -18,3 +18,11 @@ Held-out rubric, 200 points total (4 per answer): correct next step; no invented
 
 ## Limitations
 Small model; must not be used to promise refund dates, delivery guarantees or courier locations. Always verify order-specific facts in the official app/support system and never share OTP or card details.
+
+## Measured baseline
+- Qwen/Qwen2.5-0.5B-Instruct, greedy decoding: 152/200 on test50 with the automated rubric in `evaluation.py` / Kaggle notebook. Many answers were refusals or wrong-language, partially credited by the rubric; noted as a limitation.
+- Fine-tuned score added after AutoScientist completes.
+
+## Published links
+- Hugging Face: https://huggingface.co/Adarsh2049/hinglish-commerce-support-model
+- LinkedIn: https://www.linkedin.com/feed/update/urn:li:share:7539365384974639104/
